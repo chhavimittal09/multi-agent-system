@@ -2,8 +2,6 @@
 
 ### Multi Agent AI Research Pipeline
 
-**Track 4: Agentic AI | Summer Skills Sprint Challenge 2026 | StarkAI Cohort | Techneeds, IGDTUW**
-
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1.x-1C3C3C?logo=langchain&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)
